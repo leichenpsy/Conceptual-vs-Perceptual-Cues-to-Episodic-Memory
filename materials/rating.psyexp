@@ -1,0 +1,716 @@
+﻿<?xml version="1.0" ?>
+<PsychoPy2experiment encoding="utf-8" version="2024.1.4">
+  <Settings>
+    <Param val="3" valType="str" updates="None" name="Audio latency priority"/>
+    <Param val="ptb" valType="str" updates="None" name="Audio lib"/>
+    <Param val="" valType="str" updates="None" name="Completed URL"/>
+    <Param val="auto" valType="str" updates="None" name="Data file delimiter"/>
+    <Param val="u'data/%s_%s_%s' % (expInfo['participant'], expName, expInfo['date'])" valType="code" updates="None" name="Data filename"/>
+    <Param val="True" valType="bool" updates="None" name="Enable Escape"/>
+    <Param val="" valType="str" updates="None" name="End Message"/>
+    <Param val="{'participant': 'f&quot;{randint(0, 999999):06.0f}&quot;', 'session': '001'}" valType="code" updates="None" name="Experiment info"/>
+    <Param val="True" valType="bool" updates="None" name="Force stereo"/>
+    <Param val="True" valType="bool" updates="None" name="Full-screen window"/>
+    <Param val="" valType="str" updates="None" name="HTML path"/>
+    <Param val="" valType="str" updates="None" name="Incomplete URL"/>
+    <Param val="testMonitor" valType="str" updates="None" name="Monitor"/>
+    <Param val="[]" valType="list" updates="None" name="Resources"/>
+    <Param val="False" valType="bool" updates="None" name="Save csv file"/>
+    <Param val="True" valType="bool" updates="None" name="Save excel file"/>
+    <Param val="False" valType="bool" updates="None" name="Save hdf5 file"/>
+    <Param val="True" valType="bool" updates="None" name="Save log file"/>
+    <Param val="True" valType="bool" updates="None" name="Save psydat file"/>
+    <Param val="True" valType="bool" updates="None" name="Save wide csv file"/>
+    <Param val="1" valType="num" updates="None" name="Screen"/>
+    <Param val="True" valType="bool" updates="None" name="Show info dlg"/>
+    <Param val="False" valType="bool" updates="None" name="Show mouse"/>
+    <Param val="height" valType="str" updates="None" name="Units"/>
+    <Param val="" valType="str" updates="None" name="Use version"/>
+    <Param val="[2048, 1152]" valType="list" updates="None" name="Window size (pixels)"/>
+    <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+    <Param val="" valType="str" updates="None" name="backgroundImg"/>
+    <Param val="avg" valType="str" updates="None" name="blendMode"/>
+    <Param val="float" valType="str" updates="None" name="clockFormat"/>
+    <Param val="{'thisRow.t': 'priority.CRITICAL', 'expName': 'priority.LOW'}" valType="dict" updates="None" name="colPriority"/>
+    <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+    <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+    <Param val="100.1.1.1" valType="str" updates="None" name="elAddress"/>
+    <Param val="FILTER_LEVEL_2" valType="str" updates="None" name="elDataFiltering"/>
+    <Param val="FILTER_LEVEL_OFF" valType="str" updates="None" name="elLiveFiltering"/>
+    <Param val="EYELINK 1000 DESKTOP" valType="str" updates="None" name="elModel"/>
+    <Param val="ELLIPSE_FIT" valType="str" updates="None" name="elPupilAlgorithm"/>
+    <Param val="PUPIL_AREA" valType="str" updates="None" name="elPupilMeasure"/>
+    <Param val="1000" valType="num" updates="None" name="elSampleRate"/>
+    <Param val="False" valType="bool" updates="None" name="elSimMode"/>
+    <Param val="RIGHT_EYE" valType="str" updates="None" name="elTrackEyes"/>
+    <Param val="PUPIL_CR_TRACKING" valType="str" updates="None" name="elTrackingMode"/>
+    <Param val="rating" valType="str" updates="None" name="expName"/>
+    <Param val="on Sync" valType="str" updates="None" name="exportHTML"/>
+    <Param val="None" valType="str" updates="None" name="eyetracker"/>
+    <Param val="" valType="code" updates="None" name="frameRate"/>
+    <Param val="Attempting to measure frame rate of screen, please wait..." valType="str" updates="None" name="frameRateMsg"/>
+    <Param val="127.0.0.1" valType="str" updates="None" name="gpAddress"/>
+    <Param val="4242" valType="num" updates="None" name="gpPort"/>
+    <Param val="ioHub" valType="str" updates="None" name="keyboardBackend"/>
+    <Param val="warning" valType="code" updates="None" name="logging level"/>
+    <Param val="True" valType="bool" updates="None" name="measureFrameRate"/>
+    <Param val="('MIDDLE_BUTTON',)" valType="list" updates="None" name="mgBlink"/>
+    <Param val="CONTINUOUS" valType="str" updates="None" name="mgMove"/>
+    <Param val="0.5" valType="num" updates="None" name="mgSaccade"/>
+    <Param val="neon.local" valType="str" updates="None" name="plCompanionAddress"/>
+    <Param val="8080" valType="num" updates="None" name="plCompanionPort"/>
+    <Param val="True" valType="bool" updates="None" name="plCompanionRecordingEnabled"/>
+    <Param val="0.6" valType="num" updates="None" name="plConfidenceThreshold"/>
+    <Param val="True" valType="bool" updates="None" name="plPupilCaptureRecordingEnabled"/>
+    <Param val="" valType="str" updates="None" name="plPupilCaptureRecordingLocation"/>
+    <Param val="127.0.0.1" valType="str" updates="None" name="plPupilRemoteAddress"/>
+    <Param val="50020" valType="num" updates="None" name="plPupilRemotePort"/>
+    <Param val="1000" valType="num" updates="None" name="plPupilRemoteTimeoutMs"/>
+    <Param val="False" valType="bool" updates="None" name="plPupillometryOnly"/>
+    <Param val="psychopy_iohub_surface" valType="str" updates="None" name="plSurfaceName"/>
+    <Param val="1" valType="code" updates="None" name="runMode"/>
+    <Param val="False" valType="bool" updates="None" name="rush"/>
+    <Param val="time" valType="str" updates="None" name="sortColumns"/>
+    <Param val="" valType="str" updates="None" name="tbLicenseFile"/>
+    <Param val="" valType="str" updates="None" name="tbModel"/>
+    <Param val="60" valType="num" updates="None" name="tbSampleRate"/>
+    <Param val="" valType="str" updates="None" name="tbSerialNo"/>
+    <Param val="pyglet" valType="str" updates="None" name="winBackend"/>
+  </Settings>
+  <Routines>
+    <Routine name="trial">
+      <RoutineSettingsComponent name="trial" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="trial" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <ImageComponent name="target_pic" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$'images/' + target + '1.jpg'" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="target_pic" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0.2)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.3, 0.3)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <CodeComponent name="code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="trial_index = rating.thisN;&amp;#10;current_a_position = position_a_list[trial_index];&amp;#10;current_b_position = position_b_list[trial_index];&amp;#10;if ((trial_type === &quot;semantic&quot;)) {&amp;#10;    sentence = &quot;Which of the below pictures is semantically closer to the above picture?&quot;;&amp;#10;    text_color = &quot;blue&quot;;&amp;#10;    correct_answer = &quot;semantic&quot;;&amp;#10;} else {&amp;#10;    sentence = &quot;Which of the below pictures looks more similar to the above picture?&quot;;&amp;#10;    text_color = &quot;yellow&quot;;&amp;#10;    correct_answer = &quot;perceptual&quot;;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="trial_index = rating.thisN&amp;#10;current_a_position = position_a_list[trial_index]&amp;#10;current_b_position = position_b_list[trial_index]&amp;#10;&amp;#10;if trial_type == 'semantic':&amp;#10;    sentence = 'Which of the below pictures is semantically closer to the above picture?'&amp;#10;    text_color = 'blue'&amp;#10;    correct_answer = 'semantic'&amp;#10;else: &amp;#10;    sentence = 'Which of the below pictures looks more similar to the above picture?'&amp;#10;    text_color = 'yellow'&amp;#10;    correct_answer = 'perceptual'&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <ImageComponent name="perceptual" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$'images/' + diff_category + '1.jpg'" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="perceptual" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="current_a_position" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.3, 0.3)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <ImageComponent name="semantic" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$'images/' + same_category + '1.jpg'" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="semantic" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="current_b_position" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.3, 0.3)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <MouseComponent name="choice" plugin="None">
+        <Param val="perceptual,semantic" valType="list" updates="constant" name="clickable"/>
+        <Param val="correct_answer" valType="list" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="valid click" valType="str" updates="constant" name="forceEndRoutineOnPress"/>
+        <Param val="choice" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="constant" name="newClicksOnly"/>
+        <Param val="on click" valType="str" updates="None" name="saveMouseState"/>
+        <Param val="name," valType="list" updates="constant" name="saveParamsClickable"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="False" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="mouse onset" valType="str" updates="constant" name="timeRelativeTo"/>
+      </MouseComponent>
+      <TextComponent name="question" plugin="None">
+        <Param val="$text_color" valType="color" updates="set every repeat" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="question" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$sentence" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+    </Routine>
+    <Routine name="prepare">
+      <RoutineSettingsComponent name="prepare" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="prepare" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="position_prepare" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="import random&amp;#10;total_trials_per_condition = 200&amp;#10;# Create position lists&amp;#10;position_a_list = [[-0.3, -0.2]] * total_trials_per_condition + [[0.3, -0.2]] * total_trials_per_condition&amp;#10;position_b_list = [[0.3, -0.2]] * total_trials_per_condition + [[-0.3, -0.2]] * total_trials_per_condition&amp;#10;&amp;#10;# Shuffle the lists to randomize trial order&amp;#10;combined = list(zip(position_a_list, position_b_list))&amp;#10;random.shuffle(combined)&amp;#10;position_a_list, position_b_list = zip(*combined)&amp;#10;&amp;#10;# Convert them back to lists&amp;#10;position_a_list = list(position_a_list)&amp;#10;position_b_list = list(position_b_list)" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="current_trial_index = rating.thisN;&amp;#10;current_position = positions_list[current_trial_index];&amp;#10;if ((current_position === &quot;left_a_right_b&quot;)) {&amp;#10;    position_a = [(- 0.5), 0];&amp;#10;    position_b = [0.5, 0];&amp;#10;} else {&amp;#10;    position_a = [0.5, 0];&amp;#10;    position_b = [(- 0.5), 0];&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="position_prepare" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <TextComponent name="instruction_prepare" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="instruction_prepare" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="You've completed the examples!&amp;#10;&amp;#10;In the real trials, there are no feedback or correct answers on the screen.&amp;#10;&amp;#10;Please press 'Space' to start the real trials.&amp;#10;" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="enter_trials" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="enter_trials" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="nothing" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="welcome">
+      <RoutineSettingsComponent name="welcome" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="welcome" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="Welcome_instruction" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.025" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="Welcome_instruction" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Thanks for helping me prepare the materials.&amp;#10;&amp;#10;In the next session, you will see three pictures in each trial. The target picture is on the upper part on the screen and the two choice pictures are on the bottom part of the screen. You need to judge which of the two option picture is semantically or perceptually closer to the target picture.&amp;#10;&amp;#10;The question is on the middle of the screen. You will see two types of the questions:&amp;#10;&amp;#10;1. 'Which of the below pictures is semantically closer to the above picture?' This question is marked with color blue.&amp;#10;&amp;#10;2. 'Which of the below pictures looks more similar to the above picture?' This question is marked with color yellow.&amp;#10;&amp;#10;Please press 'Space' to see two examples." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="key_resp" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="key_resp" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="nothing" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="False" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <CodeComponent name="prepare_example" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="example_correct_response = [&quot;semantic&quot;, &quot;perceptual&quot;];&amp;#10;example_questions = [&quot;Which of the below pictures is semantically closer to the above picture?&quot;, &quot;Which of the below pictures looks more similar to the above picture?&quot;];&amp;#10;example_colors = [&quot;blue&quot;, &quot;yellow&quot;];&amp;#10;example_positions1 = [[(- 0.3), (- 0.2)], [0.3, (- 0.2)]];&amp;#10;example_positions2 = [[0.3, (- 0.2)], [(- 0.3), (- 0.2)]];&amp;#10;correct_answers = [&quot;speaker&quot;, &quot;umbrella&quot;];&amp;#10;example_targets = [&quot;microphone&quot;, &quot;mushroom&quot;];&amp;#10;example_perceptuals = [&quot;icecream&quot;, &quot;umbrella&quot;];&amp;#10;example_semantics = [&quot;speaker&quot;, &quot;potato&quot;];&amp;#10;if (example_choice.isPressedIn(example_semantic)) {&amp;#10;    if ((correct_response === &quot;semantic&quot;)) {&amp;#10;        continueRoutine = false;&amp;#10;    }&amp;#10;} else {&amp;#10;    if (example_choice.isPressedIn(example_perceptual)) {&amp;#10;        if ((correct_response === &quot;perceptual&quot;)) {&amp;#10;            continueRoutine = false;&amp;#10;        }&amp;#10;    }&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="example_correct_response = ['semantic','perceptual']&amp;#10;&amp;#10;example_questions = ['Which of the below pictures is semantically closer to the above picture?','Which of the below pictures looks more similar to the above picture?']&amp;#10;example_colors = ['blue','yellow']&amp;#10;example_positions1 = [[-0.3,-0.2],[0.3,-0.2]]&amp;#10;example_positions2 = [[0.3,-0.2],[-0.3,-0.2]]&amp;#10;correct_answers = ['speaker','umbrella']&amp;#10;&amp;#10;example_targets = ['microphone','mushroom']&amp;#10;example_perceptuals = ['icecream','umbrella']&amp;#10;example_semantics = ['speaker','potato']&amp;#10;&amp;#10;" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="prepare_example" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="Example">
+      <RoutineSettingsComponent name="Example" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="Example" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="example_params" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="example_index = two_examples.thisN&amp;#10;example_perceptual_pic = example_perceptuals[example_index]&amp;#10;example_semantic_pic = example_semantics[example_index]&amp;#10;correct_response = example_correct_response[example_index]&amp;#10;example_perceptual_position = example_positions1[example_index]&amp;#10;example_semantic_position = example_positions2[example_index]&amp;#10;example_target_pic = example_targets[example_index]&amp;#10;example_question_sentence = example_questions[example_index]&amp;#10;example_font_color = example_colors[example_index]&amp;#10;example_answer_word = correct_answers[example_index]&amp;#10;&amp;#10;example_answer_sentence = f'The correct answer is {example_answer_word}. Please click the picture of {example_answer_word}'" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="if example_choice.isPressedIn(example_semantic):&amp;#10;    if correct_response == 'semantic':&amp;#10;        continueRoutine = False  # End the routine on correct click&amp;#10;        &amp;#10;elif example_choice.isPressedIn(example_perceptual):&amp;#10;    if correct_response == 'perceptual':&amp;#10;        continueRoutine = False&amp;#10;        " valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="if (example_choice.isPressedIn(example_semantic)) {&amp;#10;    if ((correct_response === &quot;semantic&quot;)) {&amp;#10;        continueRoutine = false;&amp;#10;    }&amp;#10;} else {&amp;#10;    if (example_choice.isPressedIn(example_perceptual)) {&amp;#10;        if ((correct_response === &quot;perceptual&quot;)) {&amp;#10;            continueRoutine = false;&amp;#10;        }&amp;#10;    }&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="example_params" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <ImageComponent name="example_target" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$'images/' + example_target_pic + '1.jpg'" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="example_target" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0.2)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.3, 0.3)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <ImageComponent name="example_semantic" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$'images/' + example_semantic_pic + '1.jpg'" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="example_semantic" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="example_semantic_position" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.3, 0.3)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <ImageComponent name="example_perceptual" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="$'images/' + example_perceptual_pic + '1.jpg'" valType="file" updates="set every repeat" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="example_perceptual" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="example_perceptual_position" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.3, 0.3)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <TextComponent name="example_question" plugin="None">
+        <Param val="$example_font_color" valType="color" updates="set every repeat" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="example_question" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$example_question_sentence" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="example_answer" plugin="None">
+        <Param val="$example_font_color" valType="color" updates="set every repeat" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.02" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="example_answer" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, -0.03)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$example_answer_sentence" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <MouseComponent name="example_choice" plugin="None">
+        <Param val="example_semantic,example_perceptual" valType="list" updates="constant" name="clickable"/>
+        <Param val="'example1_semantic'" valType="list" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="any click" valType="str" updates="constant" name="forceEndRoutineOnPress"/>
+        <Param val="example_choice" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="constant" name="newClicksOnly"/>
+        <Param val="on valid click" valType="str" updates="None" name="saveMouseState"/>
+        <Param val="name," valType="list" updates="constant" name="saveParamsClickable"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="False" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="mouse onset" valType="str" updates="constant" name="timeRelativeTo"/>
+      </MouseComponent>
+    </Routine>
+    <Routine name="wait">
+      <RoutineSettingsComponent name="wait" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="wait" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="wait_instruction" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="wait_instruction" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="4" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="You've completed all the trials.&amp;#10;&amp;#10;The data is being saved. Please don't close the window" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="close_instruction" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="close_instruction" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="4" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="You may close the window now. Or press 'Space' to end the experiment.&amp;#10;&amp;#10;Thanks again for your participation!" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="close_experiment" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="close_experiment" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="4" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="nothing" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+  </Routines>
+  <Flow>
+    <Routine name="welcome"/>
+    <LoopInitiator loopType="TrialHandler" name="two_examples">
+      <Param name="Selected rows" updates="None" val="0:2" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'example': 1}, {'example': 2}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="examples.xlsx" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="False" valType="bool"/>
+      <Param name="loopType" updates="None" val="sequential" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="num"/>
+      <Param name="name" updates="None" val="two_examples" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="Example"/>
+    <LoopTerminator name="two_examples"/>
+    <Routine name="prepare"/>
+    <LoopInitiator loopType="TrialHandler" name="rating">
+      <Param name="Selected rows" updates="None" val="0:5" valType="str"/>
+      <Param name="conditions" updates="None" val="[{'set_number': 1, 'target_category': 'fruit', 'target': 'apple', 'same_category': 'grape', 'diff_category': 'ink', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'coconut', 'same_category': 'strawberry', 'diff_category': 'bubblechair', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'grape', 'same_category': 'mango', 'diff_category': 'chandelier', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'banana', 'same_category': 'apple', 'diff_category': 'ruler', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'strawberry', 'same_category': 'papaya', 'diff_category': 'clip', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'pear', 'same_category': 'coconut', 'diff_category': 'pencilsharper', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'papaya', 'same_category': 'blueberry', 'diff_category': 'cot', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'mango', 'same_category': 'sugarcane', 'diff_category': 'mouse', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'blackberry', 'same_category': 'pear', 'diff_category': 'bookshelf', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'blueberry', 'same_category': 'banana', 'diff_category': 'sofa', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'sugarcane', 'same_category': 'avocado', 'diff_category': 'pencil', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'avocado', 'same_category': 'blackberry', 'diff_category': 'chair', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'ottoman', 'same_category': 'longsofa', 'diff_category': 'apple', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'bubblechair', 'same_category': 'stool', 'diff_category': 'tape', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'chandelier', 'same_category': 'crib', 'diff_category': 'adapter', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'longsofa', 'same_category': 'sofa', 'diff_category': 'banana', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'stool', 'same_category': 'bookshelf', 'diff_category': 'strawberry', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'nightstand', 'same_category': 'rack', 'diff_category': 'pear', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'cot', 'same_category': 'nightstand', 'diff_category': 'eraser', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'cradle', 'same_category': 'ottoman', 'diff_category': 'mango', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'bookshelf', 'same_category': 'chair', 'diff_category': 'printer', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'sofa', 'same_category': 'cot', 'diff_category': 'stapler', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'rack', 'same_category': 'bubblechair', 'diff_category': 'sugarcane', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'chair', 'same_category': 'chandelier', 'diff_category': 'whiteout', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'ink', 'same_category': 'stapler', 'diff_category': 'ottoman', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'tape', 'same_category': 'ruler', 'diff_category': 'coconut', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'adapter', 'same_category': 'mouse', 'diff_category': 'grape', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'ruler', 'same_category': 'clip', 'diff_category': 'longsofa', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'clip', 'same_category': 'whiteout', 'diff_category': 'stool', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'pencilsharper', 'same_category': 'tape', 'diff_category': 'nightstand', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'eraser', 'same_category': 'ink', 'diff_category': 'papaya', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'mouse', 'same_category': 'printer', 'diff_category': 'cradle', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'printer', 'same_category': 'pencilshaper', 'diff_category': 'blackberry', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'stapler', 'same_category': 'pencil', 'diff_category': 'blueberry', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'pencil', 'same_category': 'eraser', 'diff_category': 'rack', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'whiteout', 'same_category': 'adapter', 'diff_category': 'avocado', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'rose', 'same_category': 'vine', 'diff_category': 'spatula', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'tulip', 'same_category': 'orchid', 'diff_category': 'skirt', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'callalily', 'same_category': 'baobab', 'diff_category': 'gravyboat', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'maple', 'same_category': 'cactus', 'diff_category': 'knittedhat', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'lotuspod', 'same_category': 'callalily', 'diff_category': 'ladle', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'cactus', 'same_category': 'bamboo', 'diff_category': 'mitten', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'sunflower', 'same_category': 'pine', 'diff_category': 'plate', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'orchid', 'same_category': 'lotuspod', 'diff_category': 'bowtie', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'pine', 'same_category': 'tulip', 'diff_category': 'pastrybag', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'bamboo', 'same_category': 'sunflower', 'diff_category': 'tie', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'baobab', 'same_category': 'rose', 'diff_category': 'rollingpin', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'vine', 'same_category': 'maple', 'diff_category': 'scarf', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'dress', 'same_category': 'scarf', 'diff_category': 'rose', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'skirt', 'same_category': 'boots', 'diff_category': 'goblet', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'socks', 'same_category': 'strawhat', 'diff_category': 'callalily', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'knittedhat', 'same_category': 'tie', 'diff_category': 'kettle', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'kuficap', 'same_category': 'socks', 'diff_category': 'lotuspod', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'mitten', 'same_category': 'bowtie', 'diff_category': 'mug', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'strawhat', 'same_category': 'mitten', 'diff_category': 'sunflower', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'bowtie', 'same_category': 'dress', 'diff_category': 'cup', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'pointyhat', 'same_category': 'kuficap', 'diff_category': 'pine', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'tie', 'same_category': 'skirt', 'diff_category': 'knife', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'boots', 'same_category': 'pointyhat', 'diff_category': 'baobab', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'scarf', 'same_category': 'knittedhat', 'diff_category': 'tongs', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'spatula', 'same_category': 'cup', 'diff_category': 'dress', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'goblet', 'same_category': 'tongs', 'diff_category': 'tulip', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'gravyboat', 'same_category': 'knife', 'diff_category': 'socks', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'kettle', 'same_category': 'ladle', 'diff_category': 'maple', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'ladle', 'same_category': 'gravyboat', 'diff_category': 'kuficap', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'mug', 'same_category': 'spatula', 'diff_category': 'cactus', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'plate', 'same_category': 'pastrybag', 'diff_category': 'strawhat', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'cup', 'same_category': 'rollingpin', 'diff_category': 'orchid', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'pastrybag', 'same_category': 'goblet', 'diff_category': 'pointyhat', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'knife', 'same_category': 'kettle', 'diff_category': 'bamboo', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'rollingpin', 'same_category': 'mug', 'diff_category': 'highboots', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'tongs', 'same_category': 'plate', 'diff_category': 'vine', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'animalmouse', 'same_category': 'penguin', 'diff_category': 'croissant', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'hegehog', 'same_category': 'frog', 'diff_category': 'wirebrush', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'snail', 'same_category': 'starfish', 'diff_category': 'cinnamonroll', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'penguin', 'same_category': 'snail', 'diff_category': 'clamp', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'seal', 'same_category': 'peacock', 'diff_category': 'twinkies', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'tortoise', 'same_category': 'tadpole', 'diff_category': 'circularsaw', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'bird', 'same_category': 'tortoise', 'diff_category': 'broiche', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'tadpole', 'same_category': 'hedgehog', 'diff_category': 'screweye', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'dolphin', 'same_category': 'bird', 'diff_category': 'dumpling', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'frog', 'same_category': 'dolphin', 'diff_category': 'anvil', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'peacock', 'same_category': 'mouse', 'diff_category': 'panroll', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'starfish', 'same_category': 'seal', 'diff_category': 'bolt', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'trovel', 'same_category': 'bolt', 'diff_category': 'animalmouse', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'wirebrush', 'same_category': 'trovel', 'diff_category': 'noodles', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'tapemeasure', 'same_category': 'rake', 'diff_category': 'snail', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'cclamp', 'same_category': 'anvil', 'diff_category': 'riceball', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'grinder', 'same_category': 'screweye', 'diff_category': 'seal', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'circularsaw', 'same_category': 'sickle', 'diff_category': 'burger', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'drainplug', 'same_category': 'cclamp', 'diff_category': 'bird', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'screweye', 'same_category': 'drainplug', 'diff_category': 'lollipop', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'sickle', 'same_category': 'wirebrush', 'diff_category': 'dolphin', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'anvil', 'same_category': 'tapemeasure', 'diff_category': 'zongzi', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'rake', 'same_category': 'grinder', 'diff_category': 'peacock', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'bolt', 'same_category': 'circularsaw', 'diff_category': 'cookie', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'croissant', 'same_category': 'noodles', 'diff_category': 'trovel', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'noodles', 'same_category': 'zongzi', 'diff_category': 'hedgehog', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'cinnamonroll', 'same_category': 'twinkies', 'diff_category': 'tapemeasure', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'riceball', 'same_category': 'cookie', 'diff_category': 'penguin', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'twinkies', 'same_category': 'broiche', 'diff_category': 'grinder', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'burger', 'same_category': 'croissant', 'diff_category': 'tortoise', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'broiche', 'same_category': 'dumpling', 'diff_category': 'drainplug', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'lollipop', 'same_category': 'riceball', 'diff_category': 'tadpole', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'dumpling', 'same_category': 'panroll', 'diff_category': 'sickle', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'zongzi', 'same_category': 'cinnamonroll', 'diff_category': 'frog', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'panroll', 'same_category': 'lollipop', 'diff_category': 'rake', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'cookie', 'same_category': 'burger', 'diff_category': 'starfish', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'airship', 'same_category': 'raft', 'diff_category': 'football', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'hotairballon', 'same_category': 'scooter', 'diff_category': 'bell', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'tractor', 'same_category': 'canoe', 'diff_category': 'chestpress', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'ambulance', 'same_category': 'glider', 'diff_category': 'curling', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'scooter', 'same_category': 'cablecar', 'diff_category': 'saxophopne', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'segway', 'same_category': 'plane', 'diff_category': 'talkingdrum', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'raft', 'same_category': 'ambulance', 'diff_category': 'xylophone', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'glider', 'same_category': 'onewheelbike', 'diff_category': 'billiardrack', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'canoe', 'same_category': 'hotairballoon', 'diff_category': 'violin', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'plane', 'same_category': 'tractor', 'diff_category': 'electricguitar', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'onewheelbike', 'same_category': 'airship', 'diff_category': 'archerytarget', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'cablecar', 'same_category': 'segway', 'diff_category': 'yogaball', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'football', 'same_category': 'baseballbat', 'diff_category': 'ocarina', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'badminton ball', 'same_category': 'bow', 'diff_category': 'hotairballoon', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'chestpress', 'same_category': 'dumbbell', 'diff_category': 'organ', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'curling', 'same_category': 'billiardrack', 'diff_category': 'accordion', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'golfclub', 'same_category': 'football', 'diff_category': 'scooter', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'dumbbell', 'same_category': 'yogamat', 'diff_category': 'segway', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'yogamat', 'same_category': 'yogaball', 'diff_category': 'raft', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'billiardrack', 'same_category': 'chestpress', 'diff_category': 'triangle', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'bow', 'same_category': 'archerytarget', 'diff_category': 'canoe', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'baseballbat', 'same_category': 'curling', 'diff_category': 'plane', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'archerytarget', 'same_category': 'golfclub', 'diff_category': 'gone', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'yogaball', 'same_category': 'badmintonball', 'diff_category': 'chinesedrum', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'ocarina', 'same_category': 'chinesedrum', 'diff_category': 'airship', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'bell', 'same_category': 'triangle', 'diff_category': 'badmintonball', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'organ', 'same_category': 'violin', 'diff_category': 'tractor', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'accordion', 'same_category': 'saxophone', 'diff_category': 'ambulance', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'saxophone', 'same_category': 'ocarina', 'diff_category': 'golfclub', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'talkingdrum', 'same_category': 'organ', 'diff_category': 'dumbbell', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'xylophone', 'same_category': 'bell', 'diff_category': 'yogamat', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'triangle', 'same_category': 'talkingdrum', 'diff_category': 'glider', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'violin', 'same_category': 'gone', 'diff_category': 'bow', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'electricguitar', 'same_category': 'accordion', 'diff_category': 'baseballbat', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'gone', 'same_category': 'electricguitar', 'diff_category': 'onewheelbike', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'chinesedrum', 'same_category': 'xylophone', 'diff_category': 'cablecar', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'apple', 'same_category': 'banana', 'diff_category': 'ottoman', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'coconut', 'same_category': 'dragonfruit', 'diff_category': 'bubblechair', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'grape', 'same_category': 'blueberry', 'diff_category': 'chandelier', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'mango', 'same_category': 'cherry', 'diff_category': 'mouse', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'pear', 'same_category': 'blackberry', 'diff_category': 'pencilsharpener', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'avocado', 'same_category': 'mangosteen', 'diff_category': 'whiteout', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'longsofa', 'same_category': 'desk', 'diff_category': 'banana', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'rack', 'same_category': 'tvstand', 'diff_category': 'pencil', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'nightstand', 'same_category': 'cot', 'diff_category': 'notebook', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'sofa', 'same_category': 'chandelier', 'diff_category': 'blueberry', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'bookshelf', 'same_category': 'bubblechair', 'diff_category': 'blackberry', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'divider', 'same_category': 'ottoman', 'diff_category': 'calculator', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'ink', 'same_category': 'pencilsharpener', 'diff_category': 'cherry', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'eraser', 'same_category': 'pencil', 'diff_category': 'cot', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'longstapler', 'same_category': 'notebook', 'diff_category': 'tvstand', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'glue', 'same_category': 'calculator', 'diff_category': 'dragonfruit', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'router', 'same_category': 'mouse', 'diff_category': 'desk', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'office', 'target': 'printer', 'same_category': 'whiteout', 'diff_category': 'mangosteen', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'rose', 'same_category': 'vine', 'diff_category': 'spatula', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'callalily', 'same_category': 'bamboo', 'diff_category': 'gravyboat', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'sunflower', 'same_category': 'baobab', 'diff_category': 'strawhat', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'pine', 'same_category': 'dahlia', 'diff_category': 'pointyhat', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'cactus', 'same_category': 'lotuspod', 'diff_category': 'mitten', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'plant', 'target': 'tulip', 'same_category': 'orchid', 'diff_category': 'goblet', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'bowtie', 'same_category': 'waistdrop', 'diff_category': 'orchid', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'tie', 'same_category': 'pointyhat', 'diff_category': 'bamboo', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'scarf', 'same_category': 'strawhat', 'diff_category': 'vine', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'knittedhat', 'same_category': 'mitten', 'diff_category': 'kettle', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'cap', 'same_category': 'shorts', 'diff_category': 'measurespoon', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'leggings', 'same_category': 'vest', 'diff_category': 'tongs', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'ladle', 'same_category': 'kettle', 'diff_category': 'lotuspod', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'rollingpin', 'same_category': 'goblet', 'diff_category': 'baobab', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'whiteplate', 'same_category': 'tongs', 'diff_category': 'dahlia', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'hotcup', 'same_category': 'spatula', 'diff_category': 'vest', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'whisk', 'same_category': 'gravyboat', 'diff_category': 'waistdrop', 'trial_type': 'perceptual'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'microwave', 'same_category': 'measurespoon', 'diff_category': 'shorts', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'snail', 'same_category': 'parrot', 'diff_category': 'tapemeasure', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'seal', 'same_category': 'starfish', 'diff_category': 'grinder', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'tadpole', 'same_category': 'tortoise', 'diff_category': 'screweye', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'bird', 'same_category': 'frog', 'diff_category': 'brioche', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'dolphin', 'same_category': 'capybara', 'diff_category': 'dumpling', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'animal', 'target': 'animalmouse', 'same_category': 'peacock', 'diff_category': 'croissant', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'rake', 'same_category': 'mallet', 'diff_category': 'peacock', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'drill', 'same_category': 'screweye', 'diff_category': 'capybara', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'channellock', 'same_category': 'gear', 'diff_category': 'parrot', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'screw', 'same_category': 'grinder', 'diff_category': 'fusilli', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'handsaw', 'same_category': 'tapemeasure', 'diff_category': 'cracker', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'tool', 'target': 'gardentrovel', 'same_category': 'brasschisel', 'diff_category': 'stickicecream', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'burger', 'same_category': 'fusilli', 'diff_category': 'tortoise', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'cookie', 'same_category': 'stickicecream', 'diff_category': 'starfish', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'zongzi', 'same_category': 'craker', 'diff_category': 'frog', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'pizza', 'same_category': 'dumpling', 'diff_category': 'gear', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'baguettee', 'same_category': 'brioche', 'diff_category': 'brasschisel', 'trial_type': 'perceptual'}, {'set_number': 3, 'target_category': 'food', 'target': 'chocolatelollipop', 'same_category': 'croissant', 'diff_category': 'mallet', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'airship', 'same_category': 'jetski', 'diff_category': 'football', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'raft', 'same_category': 'hotairballoon', 'diff_category': 'xylophone', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'ambulance', 'same_category': 'woodenboat', 'diff_category': 'curling', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'glider', 'same_category': 'tractor', 'diff_category': 'triangle', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'segway', 'same_category': 'cablecar', 'diff_category': 'dumbbell', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'plane', 'same_category': 'onewheelchair', 'diff_category': 'electricguitar', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'yogamap', 'same_category': 'golfclub', 'diff_category': 'keyboardmusic', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'badmintonball', 'same_category': 'boxingbag', 'diff_category': 'hotairballoon', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'chestpress', 'same_category': 'football', 'diff_category': 'tractor', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'treadmill', 'same_category': 'baseballbat', 'diff_category': 'jetski', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'swimmingtube', 'same_category': 'dumbbell', 'diff_category': 'tambourine', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'sports', 'target': 'tennisracket', 'same_category': 'curling', 'diff_category': 'pipa', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'saxophone', 'same_category': 'tamborine', 'diff_category': 'golfclub', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'violin', 'same_category': 'triangle', 'diff_category': 'woodenboat', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'chinesedrum', 'same_category': 'pipa', 'diff_category': 'cablecar', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'gone', 'same_category': 'xylophone', 'diff_category': 'onewheelchair', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'chineseflute', 'same_category': 'keyboardmusic', 'diff_category': 'baseballbat', 'trial_type': 'perceptual'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'harmonica', 'same_category': 'electricguitar', 'diff_category': 'boxingbag', 'trial_type': 'perceptual'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'apple', 'same_category': 'grape', 'diff_category': 'ink', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'coconut', 'same_category': 'strawberry', 'diff_category': 'bubblechair', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'grape', 'same_category': 'mango', 'diff_category': 'chandelier', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'banana', 'same_category': 'apple', 'diff_category': 'ruler', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'strawberry', 'same_category': 'papaya', 'diff_category': 'clip', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'pear', 'same_category': 'coconut', 'diff_category': 'pencilsharper', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'papaya', 'same_category': 'blueberry', 'diff_category': 'cot', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'mango', 'same_category': 'sugarcane', 'diff_category': 'mouse', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'blackberry', 'same_category': 'pear', 'diff_category': 'bookshelf', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'blueberry', 'same_category': 'banana', 'diff_category': 'sofa', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'sugarcane', 'same_category': 'avocado', 'diff_category': 'pencil', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'avocado', 'same_category': 'blackberry', 'diff_category': 'chair', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'ottoman', 'same_category': 'longsofa', 'diff_category': 'apple', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'bubblechair', 'same_category': 'stool', 'diff_category': 'tape', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'chandelier', 'same_category': 'crib', 'diff_category': 'adapter', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'longsofa', 'same_category': 'sofa', 'diff_category': 'banana', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'stool', 'same_category': 'bookshelf', 'diff_category': 'strawberry', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'nightstand', 'same_category': 'rack', 'diff_category': 'pear', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'cot', 'same_category': 'nightstand', 'diff_category': 'eraser', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'cradle', 'same_category': 'ottoman', 'diff_category': 'mango', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'bookshelf', 'same_category': 'chair', 'diff_category': 'printer', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'sofa', 'same_category': 'cot', 'diff_category': 'stapler', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'rack', 'same_category': 'bubblechair', 'diff_category': 'sugarcane', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'chair', 'same_category': 'chandelier', 'diff_category': 'whiteout', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'ink', 'same_category': 'stapler', 'diff_category': 'ottoman', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'tape', 'same_category': 'ruler', 'diff_category': 'coconut', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'adapter', 'same_category': 'mouse', 'diff_category': 'grape', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'ruler', 'same_category': 'clip', 'diff_category': 'longsofa', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'clip', 'same_category': 'whiteout', 'diff_category': 'stool', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'pencilsharper', 'same_category': 'tape', 'diff_category': 'nightstand', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'eraser', 'same_category': 'ink', 'diff_category': 'papaya', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'mouse', 'same_category': 'printer', 'diff_category': 'cradle', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'printer', 'same_category': 'pencilshaper', 'diff_category': 'blackberry', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'stapler', 'same_category': 'pencil', 'diff_category': 'blueberry', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'pencil', 'same_category': 'eraser', 'diff_category': 'rack', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'whiteout', 'same_category': 'adapter', 'diff_category': 'avocado', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'rose', 'same_category': 'vine', 'diff_category': 'spatula', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'tulip', 'same_category': 'orchid', 'diff_category': 'skirt', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'callalily', 'same_category': 'baobab', 'diff_category': 'gravyboat', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'maple', 'same_category': 'cactus', 'diff_category': 'knittedhat', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'lotuspod', 'same_category': 'callalily', 'diff_category': 'ladle', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'cactus', 'same_category': 'bamboo', 'diff_category': 'mitten', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'sunflower', 'same_category': 'pine', 'diff_category': 'plate', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'orchid', 'same_category': 'lotuspod', 'diff_category': 'bowtie', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'pine', 'same_category': 'tulip', 'diff_category': 'pastrybag', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'bamboo', 'same_category': 'sunflower', 'diff_category': 'tie', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'baobab', 'same_category': 'rose', 'diff_category': 'rollingpin', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'vine', 'same_category': 'maple', 'diff_category': 'scarf', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'dress', 'same_category': 'scarf', 'diff_category': 'rose', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'skirt', 'same_category': 'boots', 'diff_category': 'goblet', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'socks', 'same_category': 'strawhat', 'diff_category': 'callalily', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'knittedhat', 'same_category': 'tie', 'diff_category': 'kettle', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'kuficap', 'same_category': 'socks', 'diff_category': 'lotuspod', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'mitten', 'same_category': 'bowtie', 'diff_category': 'mug', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'strawhat', 'same_category': 'mitten', 'diff_category': 'sunflower', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'bowtie', 'same_category': 'dress', 'diff_category': 'cup', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'pointyhat', 'same_category': 'kuficap', 'diff_category': 'pine', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'tie', 'same_category': 'skirt', 'diff_category': 'knife', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'boots', 'same_category': 'pointyhat', 'diff_category': 'baobab', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'scarf', 'same_category': 'knittedhat', 'diff_category': 'tongs', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'spatula', 'same_category': 'cup', 'diff_category': 'dress', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'goblet', 'same_category': 'tongs', 'diff_category': 'tulip', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'gravyboat', 'same_category': 'knife', 'diff_category': 'socks', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'kettle', 'same_category': 'ladle', 'diff_category': 'maple', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'ladle', 'same_category': 'gravyboat', 'diff_category': 'kuficap', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'mug', 'same_category': 'spatula', 'diff_category': 'cactus', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'plate', 'same_category': 'pastrybag', 'diff_category': 'strawhat', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'cup', 'same_category': 'rollingpin', 'diff_category': 'orchid', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'pastrybag', 'same_category': 'goblet', 'diff_category': 'pointyhat', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'knife', 'same_category': 'kettle', 'diff_category': 'bamboo', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'rollingpin', 'same_category': 'mug', 'diff_category': 'highboots', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'tongs', 'same_category': 'plate', 'diff_category': 'vine', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'animalmouse', 'same_category': 'penguin', 'diff_category': 'croissant', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'hegehog', 'same_category': 'frog', 'diff_category': 'wirebrush', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'snail', 'same_category': 'starfish', 'diff_category': 'cinnamonroll', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'penguin', 'same_category': 'snail', 'diff_category': 'clamp', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'seal', 'same_category': 'peacock', 'diff_category': 'twinkies', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'tortoise', 'same_category': 'tadpole', 'diff_category': 'circularsaw', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'bird', 'same_category': 'tortoise', 'diff_category': 'broiche', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'tadpole', 'same_category': 'hedgehog', 'diff_category': 'screweye', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'dolphin', 'same_category': 'bird', 'diff_category': 'dumpling', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'frog', 'same_category': 'dolphin', 'diff_category': 'anvil', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'peacock', 'same_category': 'mouse', 'diff_category': 'panroll', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'starfish', 'same_category': 'seal', 'diff_category': 'bolt', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'trovel', 'same_category': 'bolt', 'diff_category': 'animalmouse', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'wirebrush', 'same_category': 'trovel', 'diff_category': 'noodles', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'tapemeasure', 'same_category': 'rake', 'diff_category': 'snail', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'cclamp', 'same_category': 'anvil', 'diff_category': 'riceball', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'grinder', 'same_category': 'screweye', 'diff_category': 'seal', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'circularsaw', 'same_category': 'sickle', 'diff_category': 'burger', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'drainplug', 'same_category': 'cclamp', 'diff_category': 'bird', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'screweye', 'same_category': 'drainplug', 'diff_category': 'lollipop', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'sickle', 'same_category': 'wirebrush', 'diff_category': 'dolphin', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'anvil', 'same_category': 'tapemeasure', 'diff_category': 'zongzi', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'rake', 'same_category': 'grinder', 'diff_category': 'peacock', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'bolt', 'same_category': 'circularsaw', 'diff_category': 'cookie', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'croissant', 'same_category': 'noodles', 'diff_category': 'trovel', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'noodles', 'same_category': 'zongzi', 'diff_category': 'hedgehog', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'cinnamonroll', 'same_category': 'twinkies', 'diff_category': 'tapemeasure', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'riceball', 'same_category': 'cookie', 'diff_category': 'penguin', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'twinkies', 'same_category': 'broiche', 'diff_category': 'grinder', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'burger', 'same_category': 'croissant', 'diff_category': 'tortoise', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'broiche', 'same_category': 'dumpling', 'diff_category': 'drainplug', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'lollipop', 'same_category': 'riceball', 'diff_category': 'tadpole', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'dumpling', 'same_category': 'panroll', 'diff_category': 'sickle', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'zongzi', 'same_category': 'cinnamonroll', 'diff_category': 'frog', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'panroll', 'same_category': 'lollipop', 'diff_category': 'rake', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'cookie', 'same_category': 'burger', 'diff_category': 'starfish', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'airship', 'same_category': 'raft', 'diff_category': 'football', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'hotairballon', 'same_category': 'scooter', 'diff_category': 'bell', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'tractor', 'same_category': 'canoe', 'diff_category': 'chestpress', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'ambulance', 'same_category': 'glider', 'diff_category': 'curling', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'scooter', 'same_category': 'cablecar', 'diff_category': 'saxophopne', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'segway', 'same_category': 'plane', 'diff_category': 'talkingdrum', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'raft', 'same_category': 'ambulance', 'diff_category': 'xylophone', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'glider', 'same_category': 'onewheelbike', 'diff_category': 'billiardrack', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'canoe', 'same_category': 'hotairballoon', 'diff_category': 'violin', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'plane', 'same_category': 'tractor', 'diff_category': 'electricguitar', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'onewheelbike', 'same_category': 'airship', 'diff_category': 'archerytarget', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'cablecar', 'same_category': 'segway', 'diff_category': 'yogaball', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'football', 'same_category': 'baseballbat', 'diff_category': 'ocarina', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'badminton ball', 'same_category': 'bow', 'diff_category': 'hotairballoon', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'chestpress', 'same_category': 'dumbbell', 'diff_category': 'organ', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'curling', 'same_category': 'billiardrack', 'diff_category': 'accordion', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'golfclub', 'same_category': 'football', 'diff_category': 'scooter', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'dumbbell', 'same_category': 'yogamat', 'diff_category': 'segway', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'yogamat', 'same_category': 'yogaball', 'diff_category': 'raft', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'billiardrack', 'same_category': 'chestpress', 'diff_category': 'triangle', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'bow', 'same_category': 'archerytarget', 'diff_category': 'canoe', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'baseballbat', 'same_category': 'curling', 'diff_category': 'plane', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'archerytarget', 'same_category': 'golfclub', 'diff_category': 'gone', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'yogaball', 'same_category': 'badmintonball', 'diff_category': 'chinesedrum', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'ocarina', 'same_category': 'chinesedrum', 'diff_category': 'airship', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'bell', 'same_category': 'triangle', 'diff_category': 'badmintonball', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'organ', 'same_category': 'violin', 'diff_category': 'tractor', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'accordion', 'same_category': 'saxophone', 'diff_category': 'ambulance', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'saxophone', 'same_category': 'ocarina', 'diff_category': 'golfclub', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'talkingdrum', 'same_category': 'organ', 'diff_category': 'dumbbell', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'xylophone', 'same_category': 'bell', 'diff_category': 'yogamat', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'triangle', 'same_category': 'talkingdrum', 'diff_category': 'glider', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'violin', 'same_category': 'gone', 'diff_category': 'bow', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'electricguitar', 'same_category': 'accordion', 'diff_category': 'baseballbat', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'gone', 'same_category': 'electricguitar', 'diff_category': 'onewheelbike', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'chinesedrum', 'same_category': 'xylophone', 'diff_category': 'cablecar', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'apple', 'same_category': 'banana', 'diff_category': 'ottoman', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'coconut', 'same_category': 'dragonfruit', 'diff_category': 'bubblechair', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'grape', 'same_category': 'blueberry', 'diff_category': 'chandelier', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'mango', 'same_category': 'cherry', 'diff_category': 'mouse', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'pear', 'same_category': 'blackberry', 'diff_category': 'pencilsharpener', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'fruit', 'target': 'avocado', 'same_category': 'mangosteen', 'diff_category': 'whiteout', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'longsofa', 'same_category': 'desk', 'diff_category': 'banana', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'rack', 'same_category': 'tvstand', 'diff_category': 'pencil', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'nightstand', 'same_category': 'cot', 'diff_category': 'notebook', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'sofa', 'same_category': 'chandelier', 'diff_category': 'blueberry', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'bookshelf', 'same_category': 'bubblechair', 'diff_category': 'blackberry', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'furniture', 'target': 'divider', 'same_category': 'ottoman', 'diff_category': 'calculator', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'ink', 'same_category': 'pencilsharpener', 'diff_category': 'cherry', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'eraser', 'same_category': 'pencil', 'diff_category': 'cot', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'longstapler', 'same_category': 'notebook', 'diff_category': 'tvstand', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'glue', 'same_category': 'calculator', 'diff_category': 'dragonfruit', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'router', 'same_category': 'mouse', 'diff_category': 'desk', 'trial_type': 'semantic'}, {'set_number': 1, 'target_category': 'office', 'target': 'printer', 'same_category': 'whiteout', 'diff_category': 'mangosteen', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'rose', 'same_category': 'vine', 'diff_category': 'spatula', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'callalily', 'same_category': 'bamboo', 'diff_category': 'gravyboat', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'sunflower', 'same_category': 'baobab', 'diff_category': 'strawhat', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'pine', 'same_category': 'dahlia', 'diff_category': 'pointyhat', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'cactus', 'same_category': 'lotuspod', 'diff_category': 'mitten', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'plant', 'target': 'tulip', 'same_category': 'orchid', 'diff_category': 'goblet', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'bowtie', 'same_category': 'waistdrop', 'diff_category': 'orchid', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'tie', 'same_category': 'pointyhat', 'diff_category': 'bamboo', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'scarf', 'same_category': 'strawhat', 'diff_category': 'vine', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'knittedhat', 'same_category': 'mitten', 'diff_category': 'kettle', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'cap', 'same_category': 'shorts', 'diff_category': 'measurespoon', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'clothes', 'target': 'leggings', 'same_category': 'vest', 'diff_category': 'tongs', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'ladle', 'same_category': 'kettle', 'diff_category': 'lotuspod', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'rollingpin', 'same_category': 'goblet', 'diff_category': 'baobab', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'whiteplate', 'same_category': 'tongs', 'diff_category': 'dahlia', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'hotcup', 'same_category': 'spatula', 'diff_category': 'vest', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'whisk', 'same_category': 'gravyboat', 'diff_category': 'waistdrop', 'trial_type': 'semantic'}, {'set_number': 2, 'target_category': 'kitchen', 'target': 'microwave', 'same_category': 'measurespoon', 'diff_category': 'shorts', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'snail', 'same_category': 'parrot', 'diff_category': 'tapemeasure', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'seal', 'same_category': 'starfish', 'diff_category': 'grinder', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'tadpole', 'same_category': 'tortoise', 'diff_category': 'screweye', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'bird', 'same_category': 'frog', 'diff_category': 'brioche', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'dolphin', 'same_category': 'capybara', 'diff_category': 'dumpling', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'animal', 'target': 'animalmouse', 'same_category': 'peacock', 'diff_category': 'croissant', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'rake', 'same_category': 'mallet', 'diff_category': 'peacock', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'drill', 'same_category': 'screweye', 'diff_category': 'capybara', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'channellock', 'same_category': 'gear', 'diff_category': 'parrot', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'screw', 'same_category': 'grinder', 'diff_category': 'fusilli', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'handsaw', 'same_category': 'tapemeasure', 'diff_category': 'cracker', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'tool', 'target': 'gardentrovel', 'same_category': 'brasschisel', 'diff_category': 'stickicecream', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'burger', 'same_category': 'fusilli', 'diff_category': 'tortoise', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'cookie', 'same_category': 'stickicecream', 'diff_category': 'starfish', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'zongzi', 'same_category': 'craker', 'diff_category': 'frog', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'pizza', 'same_category': 'dumpling', 'diff_category': 'gear', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'baguettee', 'same_category': 'brioche', 'diff_category': 'brasschisel', 'trial_type': 'semantic'}, {'set_number': 3, 'target_category': 'food', 'target': 'chocolatelollipop', 'same_category': 'croissant', 'diff_category': 'mallet', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'airship', 'same_category': 'jetski', 'diff_category': 'football', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'raft', 'same_category': 'hotairballoon', 'diff_category': 'xylophone', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'ambulance', 'same_category': 'woodenboat', 'diff_category': 'curling', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'glider', 'same_category': 'tractor', 'diff_category': 'triangle', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'segway', 'same_category': 'cablecar', 'diff_category': 'dumbbell', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'vehicle', 'target': 'plane', 'same_category': 'onewheelchair', 'diff_category': 'electricguitar', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'yogamap', 'same_category': 'golfclub', 'diff_category': 'keyboardmusic', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'badmintonball', 'same_category': 'boxingbag', 'diff_category': 'hotairballoon', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'chestpress', 'same_category': 'football', 'diff_category': 'tractor', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'treadmill', 'same_category': 'baseballbat', 'diff_category': 'jetski', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'swimmingtube', 'same_category': 'dumbbell', 'diff_category': 'tambourine', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'sports', 'target': 'tennisracket', 'same_category': 'curling', 'diff_category': 'pipa', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'saxophone', 'same_category': 'tamborine', 'diff_category': 'golfclub', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'violin', 'same_category': 'triangle', 'diff_category': 'woodenboat', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'chinesedrum', 'same_category': 'pipa', 'diff_category': 'cablecar', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'gone', 'same_category': 'xylophone', 'diff_category': 'onewheelchair', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'chineseflute', 'same_category': 'keyboardmusic', 'diff_category': 'baseballbat', 'trial_type': 'semantic'}, {'set_number': 4, 'target_category': 'instrument', 'target': 'harmonica', 'same_category': 'electricguitar', 'diff_category': 'boxingbag', 'trial_type': 'semantic'}]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="rating.xlsx" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="num"/>
+      <Param name="name" updates="None" val="rating" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="trial"/>
+    <LoopTerminator name="rating"/>
+    <Routine name="wait"/>
+  </Flow>
+</PsychoPy2experiment>
