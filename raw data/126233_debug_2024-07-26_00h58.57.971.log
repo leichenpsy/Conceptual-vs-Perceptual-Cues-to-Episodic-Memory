@@ -1,0 +1,98 @@
+4.7180 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+4.7186 	INFO 	Loaded monitor calibration from ['2024_07_15 22:30']
+4.8688 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=True, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001B8A74DC160>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001B8A74DC100>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=<method-wrapper '__getattribute__' of attributeSetter object at 0x000001B8A74DEF10>, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x000001B8A88B5CA0>, multiSample=False, name='window1', numSamples=2, pos=[880.0, 420.0], screen=0, size=array([800, 600]), stencilBits=8, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+4.8690 	EXP 	window1: mouseVisible = True
+4.8690 	EXP 	window1: backgroundImage = ''
+4.8690 	EXP 	window1: backgroundFit = 'none'
+4.8693 	EXP 	window1: mouseVisible = True
+4.8697 	EXP 	window1: mouseVisible = True
+4.8715 	EXP 	window1: mouseVisible = True
+4.8719 	EXP 	window1: mouseVisible = True
+4.8756 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8764 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8773 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8782 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8791 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8798 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8806 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8815 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8821 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8826 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8834 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8842 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8850 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8858 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8866 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8875 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8883 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8889 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8895 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8905 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8911 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8914 	DEBUG 	Uploading Texture Font fontname to graphics card
+4.8983 	DEBUG 	Upload of Texture Font fontname complete
+4.8997 	EXP 	window1: mouseVisible = True
+4.8998 	EXP 	window1: mouseVisible = True
+4.9003 	EXP 	window1: mouseVisible = True
+4.9006 	EXP 	window1: mouseVisible = True
+4.9035 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.9047 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.9056 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.9058 	DEBUG 	Uploading Texture Font fontname to graphics card
+4.9116 	DEBUG 	Upload of Texture Font fontname complete
+4.9136 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+4.9136 	EXP 	window1: recordFrameIntervals = False
+5.0875 	EXP 	window1: recordFrameIntervals = True
+5.2693 	EXP 	Screen (0) actual frame rate measured at 60.59Hz
+5.2693 	EXP 	window1: recordFrameIntervals = False
+5.2694 	EXP 	window1: mouseVisible = False
+5.2701 	EXP 	window1: mouseVisible = True
+5.2703 	EXP 	window1: mouseVisible = True
+5.2707 	EXP 	window1: mouseVisible = True
+5.2710 	EXP 	window1: mouseVisible = True
+5.2739 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.2768 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.2777 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.2786 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.2795 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.2804 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.2811 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.2819 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.2828 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.2836 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.2839 	DEBUG 	Uploading Texture Font fontname to graphics card
+5.2843 	DEBUG 	Upload of Texture Font fontname complete
+5.2854 	EXP 	window1: mouseVisible = True
+5.2855 	EXP 	window1: mouseVisible = True
+5.2859 	EXP 	window1: mouseVisible = True
+5.2862 	EXP 	window1: mouseVisible = True
+5.3203 	WARNING 	launchHubServer: If using the iohub mouse or eyetracker devices, fullScr should be True.
+7.5954 	INFO 	keyboard.Keyboard is using iohub backend.
+7.5954 	EXP 	debug: status = STARTED
+7.5956 	EXP 	window1: mouseVisible = True
+7.5958 	EXP 	window1: mouseVisible = True
+7.5961 	EXP 	window1: mouseVisible = True
+7.5965 	EXP 	window1: mouseVisible = True
+7.5994 	EXP 	window1: mouseVisible = True
+7.5995 	EXP 	window1: mouseVisible = True
+7.5998 	EXP 	window1: mouseVisible = True
+7.6001 	EXP 	window1: mouseVisible = True
+7.6034 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6043 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6052 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6059 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6065 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6070 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6078 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6085 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6091 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6093 	DEBUG 	Uploading Texture Font fontname to graphics card
+7.6108 	DEBUG 	Upload of Texture Font fontname complete
+0.0336 	EXP 	textbox: autoLog = True
+0.0607 	EXP 	textbox: autoDraw = True
+10.0178 	EXP 	textbox: autoDraw = False
+10.0204 	EXP 	debug: status = STOPPED
+10.0252 	INFO 	saved data to 'C:\\Users\\leich\\OneDrive - The Chinese University of Hong Kong\\materials\\data/126233_debug_2024-07-26_00h58.57.971.csv'
+10.0264 	INFO 	saved data to C:\Users\leich\OneDrive - The Chinese University of Hong Kong\materials\data/126233_debug_2024-07-26_00h58.57.971.psydat
+10.0493 	EXP 	window1: mouseVisible = True
+10.4690 	DEBUG 	Saving data for debug ExperimentHandler
